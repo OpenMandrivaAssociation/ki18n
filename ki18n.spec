@@ -15,6 +15,7 @@ Group: System/Libraries
 Patch0: ki18n-5.9.0-extra-catalog.patch
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: pkgconfig(Qt5Core)
 BuildRequires: pkgconfig(Qt5Script)
 BuildRequires: pkgconfig(Qt5Test)
