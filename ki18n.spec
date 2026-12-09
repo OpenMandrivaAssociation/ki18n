@@ -14,6 +14,7 @@ Group: System/Libraries
 # (tpg) read extra translations from mandriva-kde-translation
 Patch0: ki18n-5.9.0-extra-catalog.patch
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: pkgconfig(Qt5Core)
 BuildRequires: pkgconfig(Qt5Script)
 BuildRequires: pkgconfig(Qt5Test)
